@@ -36,7 +36,7 @@ h2 {
   align-items: center;
   justify-content: center;
   height: 100%;
-  width: 80%;
+  width: 70%;
   margin: auto;
 }
 
@@ -53,8 +53,8 @@ h2 {
 }
 
 .container .navbar ul li {
-  padding: 10px;
-  margin: 0 10px;
+  padding: 0px;
+  margin: 0 0 0 10px;
 }
 
 .hero-container {
@@ -65,9 +65,9 @@ h2 {
   display: flex;
   justify-content: space-evenly;
   height: 100%;
-  width: 80%;
+  width: 70%;
   margin: auto;
-  padding: 20px;
+  padding: 60px 0 60px;
 }
 
 .text,
@@ -103,4 +103,36 @@ h2 {
   align-items: center;
   justify-content: center;
   margin-left: 15px;
+}
+
+.information-container {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+.information-container h3 {
+  font-size: 32px;
+  color: #1f2937;
+  font-weight: 900;
+  margin: 30px 0 30px 0;
+}
+
+.information {
+  justify-content: center;
+  align-items: space-between;
+  display: flex;
+}
+
+.illustration {
+  justify-content: center;
+  align-items: center;
+  width: 150px;
+  margin: 48px;
+}
+
+.illustration p {
+  justify-content: center;
+  align-items: center;
+  width: 150px;
 }
