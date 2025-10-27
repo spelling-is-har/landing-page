@@ -67,7 +67,7 @@ h2 {
   height: 100%;
   width: 70%;
   margin: auto;
-  padding: 60px 0 60px;
+  padding: 60px 0 80px;
 }
 
 .text,
@@ -115,24 +115,29 @@ h2 {
   font-size: 32px;
   color: #1f2937;
   font-weight: 900;
-  margin: 30px 0 30px 0;
+  margin: 50px 0 50px 0;
 }
 
 .information {
-  justify-content: center;
-  align-items: space-between;
   display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  width: 22%;
+  gap: 3em;
 }
 
 .illustration {
-  justify-content: center;
+  display: flex;
+  flex-direction: column;
   align-items: center;
-  width: 150px;
-  margin: 48px;
 }
 
 .illustration p {
-  justify-content: center;
-  align-items: center;
-  width: 150px;
+  text-align: center;
+}
+
+.illustration img {
+  border: 3px solid #3882f6;
+  border-radius: 6px;
+  box-sizing: border-box;
 }
