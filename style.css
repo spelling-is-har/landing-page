@@ -67,7 +67,7 @@ h2 {
   height: 100%;
   width: 70%;
   margin: auto;
-  padding: 60px 0 80px;
+  padding: 80px 0 80px;
 }
 
 .text,
@@ -115,7 +115,7 @@ h2 {
   font-size: 32px;
   color: #1f2937;
   font-weight: 900;
-  margin: 50px 0 50px 0;
+  margin: 80px 0 50px 0;
 }
 
 .information {
@@ -124,6 +124,7 @@ h2 {
   align-items: flex-start;
   width: 22%;
   gap: 3em;
+  padding: 0 0 80px 0;
 }
 
 .illustration {
@@ -137,7 +138,89 @@ h2 {
 }
 
 .illustration img {
-  border: 3px solid #3882f6;
-  border-radius: 6px;
+  border: 4px solid #3882f6;
+  border-radius: 12px;
   box-sizing: border-box;
+}
+
+.quote-container {
+  background-color: #e5e7eb;
+}
+
+.quote {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  width: 70%;
+  margin: auto;
+  padding: 80px 0 80px 0;
+}
+
+.quote p {
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 300;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.quote h5 {
+  align-self: flex-end;
+  font-size: 25px;
+  margin: 0 0 0 0;
+}
+
+.container-action {
+  padding: 80px 0 80px 0;
+}
+
+.container-blue {
+  display: flex;
+  width: 70%;
+  margin: auto;
+  box-sizing: border-box;
+  border: #3882f6;
+  background: #3882f6;
+  border-radius: 10px;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.container-blue button {
+  background-color: #3882f6;
+  padding: 5px 20px 5px 20px;
+  border-radius: 6px;
+  border: 3px solid white;
+  color: #f9faf8;
+  flex: 0 0 auto;
+  width: 100px;
+  height: 30px;
+}
+
+.blue-text {
+  justify-content: center;
+}
+
+.blue-text h4 {
+  color: white;
+  margin: 30px 0 0 0;
+}
+
+.blue-text p {
+  color: white;
+  margin: 0 0 30px 0;
+}
+
+.footer-container {
+  height: 100%;
+  background-color: #1f2937;
+}
+
+.footer {
+  font-size: 18px;
+  color: #e5e7eb;
+  text-align: center;
+  margin: 25px 0 25px 0;
 }
